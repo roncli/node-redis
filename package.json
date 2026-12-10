@@ -22,7 +22,7 @@
     },
     "devDependencies": {
         "@eslint/js": "10.0.1",
-        "@stylistic/eslint-plugin": "6.0.1",
+        "@stylistic/eslint-plugin": "6.1.0",
         "@types/jest": "30.0.0",
         "@types/node": "26.6.11",
         "eslint-plugin-jsdoc": "65.7.3",
